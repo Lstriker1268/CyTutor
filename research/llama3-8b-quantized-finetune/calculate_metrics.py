@@ -6,6 +6,7 @@ from collections import Counter
 BASE_DIR = Path.home() / "cytutor-baseline"
 FILES = [
     ("FP16 base", BASE_DIR / "baseline_results_v3.jsonl"),
+    ("FP16 base + fine-tuned", BASE_DIR / "fp16_finetuned_results.jsonl"),
     ("INT4 quantized", BASE_DIR / "quantized_results_int4.jsonl"),
     ("INT4 quantized + fine-tuned", BASE_DIR / "quantized_finetuned_results_int4.jsonl"),
 ]
